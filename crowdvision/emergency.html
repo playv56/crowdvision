@@ -1,0 +1,51 @@
+<div class="em-controls">
+  <button type="button" class="em-button" data-id="locate">📍 Get My Location</button>
+  <label class="em-field">Lat
+    <span class="em-number">
+      <input type="number" step="any" min="-90" max="90" data-id="lat">
+      <button type="button" data-step="lat" data-by="-1" aria-label="Move south">−</button>
+      <button type="button" data-step="lat" data-by="1" aria-label="Move north">+</button>
+    </span>
+  </label>
+  <label class="em-field">Lon
+    <span class="em-number">
+      <input type="number" step="any" min="-180" max="180" data-id="lon">
+      <button type="button" data-step="lon" data-by="-1" aria-label="Move west">−</button>
+      <button type="button" data-step="lon" data-by="1" aria-label="Move east">+</button>
+    </span>
+  </label>
+</div>
+<p class="em-note" data-id="note" role="status"></p>
+<div class="em-row">
+  <div class="ring" data-id="ring">
+    <div class="center">
+      <div class="dist" data-id="distance"></div>
+      <div class="hint" data-id="hint"></div>
+    </div>
+  </div>
+  <div class="arrow">
+    <div data-id="arrow">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 2 L19 21 L12 17 L5 21 Z" fill="rgba(229,231,235,0.92)"/>
+      </svg>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="lbl">Recommended Gate</div>
+    <div class="val" data-id="gate"></div>
+    <div class="lbl">Bearing (true)</div>
+    <div class="val" data-id="bearing"></div>
+    <div class="sub">0° = North, 90° = East. True bearing to the gate (demo).</div>
+    <div class="lbl">Instruction</div>
+    <div class="val small" data-id="instruction"></div>
+  </div>
+</div>
+<h3 class="em-title">🗺️ Mini Map</h3>
+<div class="em-map">
+  <svg data-id="map" role="img" aria-label="Plan of the demo venue with your position and the nearest gate"></svg>
+  <div class="em-zoom">
+    <button type="button" data-zoom="0.7" aria-label="Zoom in">+</button>
+    <button type="button" data-zoom="1.43" aria-label="Zoom out">−</button>
+  </div>
+  <span class="em-credit">Demo venue plan</span>
+</div>

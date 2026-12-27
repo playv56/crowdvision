@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+backgroundColor = "#020617"
+secondaryBackgroundColor = "#0B1220"
+textColor = "#E5E7EB"
+
+[server]
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

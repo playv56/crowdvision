@@ -1,0 +1,142 @@
+.em-controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  align-items: end;
+}
+.em-button {
+  justify-self: start;
+  align-self: start;
+  border-radius: 14px;
+  height: 3.1em;
+  padding: 0 12px;
+  font: inherit;
+  font-weight: 900;
+  color: #fff;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(180deg, rgba(26, 115, 232, 1), rgba(19, 90, 200, 1));
+}
+.em-button:hover { filter: brightness(1.06); border-color: rgba(255, 255, 255, 0.25); }
+.em-field { display: block; min-width: 0; font-size: 14px; }
+.em-number {
+  display: flex;
+  margin-top: 6px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0b1220;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.em-number:focus-within { border-color: #ff4b4b; }
+.em-number input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 16px;
+  color: inherit;
+  background: transparent;
+  appearance: textfield;
+}
+.em-number input::-webkit-inner-spin-button { display: none; }
+.em-number button {
+  width: 34px;
+  border: 0;
+  font-size: 18px;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.em-number button:hover { background: rgba(255, 255, 255, 0.08); }
+.em-note { min-height: 20px; margin: 10px 0 0; font-size: 13px; color: #94a3b8; }
+
+.em-row {
+  display: grid;
+  grid-template-columns: 240px 150px minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  margin-top: 12px;
+  padding: 26px;
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(900px 360px at 20% 10%, rgba(26, 115, 232, 0.22), transparent 60%),
+    radial-gradient(700px 320px at 80% 30%, rgba(0, 255, 170, 0.08), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0));
+}
+.em-row .ring {
+  width: 220px;
+  height: 220px;
+  margin: 0 auto;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: rgba(11, 18, 32, 0.55);
+  transition: box-shadow 180ms ease;
+}
+.em-row .dist { font-size: 40px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; }
+.em-row .hint { margin-top: 6px; font-size: 12px; color: rgba(148, 163, 184, 0.95); }
+.em-row .arrow { display: grid; place-items: center; }
+.em-row .arrow div { width: 110px; height: 110px; transition: transform 180ms ease; }
+.em-row .arrow svg { display: block; width: 100%; height: 100%; }
+.em-row .panel {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(11, 18, 32, 0.55);
+  padding: 18px;
+}
+.em-row .lbl { font-size: 12px; color: rgba(148, 163, 184, 0.95); }
+.em-row .lbl ~ .lbl { margin-top: 12px; }
+.em-row .val { font-size: 22px; font-weight: 900; letter-spacing: -0.01em; }
+.em-row .val.small { font-size: 14px; color: rgba(229, 231, 235, 0.92); }
+.em-row .sub { font-size: 12px; color: rgba(148, 163, 184, 0.95); }
+
+.em-title { font-size: 28px; font-weight: 600; margin: 36px 0 12px; }
+.em-map {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+  background: #fafaf8;
+  touch-action: pan-y;
+}
+.em-map svg { display: block; width: 100%; height: 100%; cursor: grab; }
+.em-map svg:active { cursor: grabbing; }
+.em-map text { font-weight: 600; paint-order: stroke; stroke: #fafaf8; stroke-width: 3px; }
+.em-zoom {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  border-radius: 4px;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+.em-zoom button {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-bottom: 1px solid #ccc;
+  background: #fff;
+  color: #000;
+  font: bold 18px sans-serif;
+  cursor: pointer;
+}
+.em-zoom button:last-child { border-bottom: 0; }
+.em-zoom button:hover { background: #f4f4f4; }
+.em-credit {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 0 6px;
+  font-size: 12px;
+  color: #333;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 860px) {
+  .em-controls { grid-template-columns: minmax(0, 1fr); }
+  .em-row { grid-template-columns: 1fr; padding: 20px; }
+}
